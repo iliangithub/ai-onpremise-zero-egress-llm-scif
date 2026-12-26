@@ -212,8 +212,8 @@ PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
 avx2
 == RAM y swap ==
                total        used        free      shared  buff/cache   available
-Mem:           7.6Gi       570Mi       6.6Gi       3.5Mi       576Mi       7.0Gi
-Swap:          2.0Gi          0B       2.0Gi
+Mem:           7.6GB       570MB       6.6GB       3.5MB       576MB       7.0GB
+Swap:          2.0GB          0B       2.0GB
 == Disco ==
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sdd       1007G  2.3G  954G   1% /
